@@ -1,0 +1,3 @@
+Server_IP=ws://127.0.0.1:8080
+RegisterID=Register6
+User_Name=FrontDesk

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Front Desk Queue</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 10px;
+      background-color: #f4f4f4;
+    }
+    #queueList {
+      list-style-type: none;
+      padding: 0;
+      margin: 10px 0;
+    }
+    #queueList li {
+      margin: 5px 0;
+      padding: 8px;
+      font-size: 16px;
+      cursor: pointer; /* Entire list item is clickable */
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    /* Optional color classes for different states */
+    .green { background-color: green; color: white; }
+    .yellow { background-color: yellow; color: black; }
+    .red { background-color: red; color: white; }
+    .blue { background-color: blue; color: white; }
+    .gray { background-color: gray; color: black; }
+  </style>
+</head>
+<body>
+  <h2>Front Desk Queue</h2>
+  <ul id="queueList"></ul>
+  <script src="popup.js"></script>
+</body>
+</html>
